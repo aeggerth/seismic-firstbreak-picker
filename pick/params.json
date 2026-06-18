@@ -1,0 +1,17 @@
+{
+  "params": {
+    "bp_lo": 5.0,
+    "bp_hi": 200.0,
+    "sta_ms": 5.0,
+    "lta_ms": 40.0,
+    "stalta_thr": 6.0,
+    "aic_win_ms": 16.0,
+    "v_max": 4000.0,
+    "v_min": 150.0,
+    "t_pad_ms": 12.0,
+    "min_snr": 3.0,
+    "min_stalta": 6.0
+  },
+  "min_conf": 0.15,
+  "tol_ms": 2.0
+}

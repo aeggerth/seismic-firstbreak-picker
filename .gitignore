@@ -1,0 +1,13 @@
+# envs / caches
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# redundant raw archive (exceeds GitHub 100 MB file limit; extracted dir is tracked)
+stacked_segy_groups_of_3.zip
+
+# never publish unrelated confidential material
+*nextherapy*
+*Cover_Note*
+*Compliance_Register*
